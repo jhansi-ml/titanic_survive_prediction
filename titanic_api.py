@@ -28,7 +28,7 @@ class Titanic(BaseModel):
                  
 @app.get("/")
 def home():
-    return {"Message":"Welcome to titanic survive model fastapi"}
+    return {"Message":"Welcome to titanic survive model fastapi Render Deployment"}
 
 @app.post("/predict")
 def predict(data:Titanic):
